@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Participantes - RDM</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="inicio">
+
+
+<h1>🍽️ RDM</h1>
+
+<h2>Participantes</h2>
+
+
+<h3 id="nomeDoEncontro"></h3>
+
+
+<label>
+Nome do participante:
+</label>
+
+
+<br>
+
+
+<input 
+id="nome"
+type="text"
+placeholder="Digite o nome"
+>
+
+
+<button onclick="adicionarPessoa()">
+Adicionar
+</button>
+
+
+<br><br>
+
+
+<p id="contador">
+0 / 50 participantes cadastrados
+</p>
+
+
+<h3>Lista de participantes:</h3>
+
+
+<ul id="lista"></ul>
+
+
+
+<button onclick="irParaMesas()">
+Continuar para configuração das mesas
+</button>
+
+
+
+</div>
+
+
+
+<script src="encontro.js"></script>
+
+<script src="participantes.js"></script>
+
+<script>
+
+function irParaMesas(){
+
+    window.location.href = "mesas.html";
+
+}
+
+</script>
+
+</body>
+
+</html>
